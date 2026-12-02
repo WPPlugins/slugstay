@@ -1,0 +1,1 @@
+{ "core": null, "port": 8880, "testsPort": 8881, "mappings": { "wp-content/plugins/slugstay": "/home/runner/work/static-files-manager/static-files-manager/dist/plugin-check/slugstay" } }
